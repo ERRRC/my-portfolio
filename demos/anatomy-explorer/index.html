@@ -1,0 +1,71 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width,initial-scale=1">
+  <meta name="theme-color" content="#112D36">
+  <meta name="description" content="从器官到血管，点击、分层和练习，让人体解剖学变得直观。">
+  <title>人体探索室 · 互动解剖图谱</title>
+  <link rel="stylesheet" href="style.css?v=3.1">
+  <link rel="stylesheet" href="detail-viewer.css?v=4.1">
+  <link rel="stylesheet" href="course.css?v=5">
+</head>
+<body>
+  <header class="site-header">
+    <a class="brand" href="./" aria-label="人体探索室首页"><span class="brand-mark">✳</span><span>人体探索室<small>HUMAN ANATOMY LAB</small></span></a>
+    <nav class="mode-tabs" aria-label="学习模式"><button id="exploreMode" class="active" aria-pressed="true">探索图谱</button><button id="courseMode" aria-pressed="false" aria-controls="coursePanel">教材导学</button><button id="quizMode" aria-pressed="false">识图练习</button></nav>
+    <button class="progress-button" id="openProgress"><span class="progress-dot"></span>已探索 <strong id="visitedCount">0</strong><span id="totalCount">/ 46</span></button>
+  </header>
+  <main class="workspace">
+    <aside class="catalog">
+      <div class="catalog-intro"><p class="eyebrow">认识身体，从这里开始</p><h1>把人体，<br>一层层读懂。</h1><p>点击一处结构，发现它的位置、<br>作用，以及与身体的联系。</p></div>
+      <label class="search-box"><span aria-hidden="true">⌕</span><input id="search" type="search" placeholder="搜索器官、血管、骨骼…" aria-label="搜索结构"><kbd>/</kbd></label>
+      <div class="section-title"><h2>系统图层</h2><button id="restoreLayers" class="text-button">还原</button></div>
+      <div id="layerControls" class="layers"></div>
+      <div class="layer-actions"><button id="isolate" class="quiet-button">只看当前系统</button><button id="showAll" class="quiet-button">叠加全部</button></div>
+      <div class="section-title list-heading"><h2 id="listTitle">结构目录</h2><span id="resultCount"></span></div>
+      <div id="structureList" class="structure-list" aria-label="结构目录"></div>
+      <div class="catalog-footer"><span class="shortcut-icon">↖</span><p>选中后拖动可平移<br><span>滚轮缩放 · 双击复位</span></p></div>
+    </aside>
+    <section class="atlas" aria-label="互动人体图">
+      <div class="atlas-heading"><div><p class="eyebrow">INTERACTIVE ATLAS / 01</p><h2 id="viewerTitle">人体解剖图谱</h2></div><div class="view-actions"><button id="quickQuizNext" class="quiet-button" hidden>下一题 →</button><button id="torsoView" class="text-button">胸腹放大 ⌖</button><span class="view-badge">前面观<span class="live-dot"></span></span></div></div>
+      <div class="viewer" id="viewer">
+        <div class="viewer-top"><span id="layerSummary">器官 + 动脉 + 静脉</span><label class="label-switch"><input id="labelsToggle" type="checkbox" checked><span>名称标注</span></label></div>
+        <div class="orientation"><span>R / 右</span><span>L / 左</span></div>
+        <div id="svgMount" class="svg-mount"></div>
+        <div id="organTooltip" class="organ-tooltip" hidden></div>
+        <div class="viewer-bottom"><span class="view-note">左右以被观察者自身为准</span><div class="zoom-controls"><button id="focusStructure" aria-label="聚焦所选结构" title="聚焦所选结构">⌖</button><button id="zoomOut" aria-label="缩小">−</button><output id="zoomValue">100%</output><button id="zoomIn" aria-label="放大">＋</button><button id="resetView" aria-label="复位" title="复位">⟲</button></div></div>
+        <div class="anatomy-legend"><span><i class="dot arterial"></i>动脉</span><span><i class="dot venous"></i>静脉</span><span><i class="dot tissue"></i>器官</span></div>
+      </div>
+      <div class="canvas-caption"><span>教学示意图 · 位置、比例和层次作了简化</span><button id="openHelp" class="text-button">如何探索 <span>↗</span></button></div>
+      <section id="quizPanel" class="quiz-panel" hidden aria-live="polite"></section>
+    </section>
+    <aside class="details" id="details" aria-label="结构详情">
+      <div class="detail-kicker"><span>结构档案</span><span id="structureIndex">01 / 46</span></div>
+      <div id="detailContent"></div>
+      <section class="flow-section"><div class="section-title"><h2>沿着血液走一圈</h2><span class="small-muted">循环导览</span></div><p class="flow-intro">从右心出发，经肺与全身，再回到心。</p><div id="flowSteps" class="flow-steps"></div><div class="flow-controls"><button id="flowPlay" class="primary-button">开始导览 <span>→</span></button><button id="flowNext" class="icon-button" aria-label="下一步循环导览">›</button><button id="flowStop" class="icon-button" aria-label="结束循环导览">⟲</button></div><p id="flowExplanation" class="flow-explanation" aria-live="polite"></p></section>
+      <p class="details-footnote">把结构与功能联系起来，<br>比单独记住一个名称更有用。</p>
+    </aside>
+  </main>
+  <main id="coursePanel" hidden aria-label="教材导学"></main>
+  <dialog id="infoDialog"><div class="dialog-heading"><h2 id="dialogTitle"></h2><button id="closeDialog" class="icon-button" aria-label="关闭">×</button></div><div id="dialogBody"></div></dialog>
+  <div id="toast" role="status" class="toast" hidden></div>
+  <dialog id="anatomyDetailDialog" aria-labelledby="detailReaderTitle">
+    <div class="detail-reader-shell">
+      <header class="detail-reader-heading"><div><p class="detail-reader-brand">LOCAL ANATOMY / 局部解剖</p><div class="detail-reader-title-row"><h2 id="detailReaderTitle"></h2><span id="detailReaderEnglish"></span></div></div><div class="detail-reader-actions"><select id="detailStructureSelect" aria-label="切换精细解剖结构"></select><button id="detailReaderClose" type="button">返回人体图谱 ×</button></div></header>
+      <div class="detail-reader-viewbar"><div id="detailViewTabs" role="group" aria-label="解剖视图"></div><span id="detailPlateCount"></span></div>
+      <div class="detail-reader-layout">
+        <section class="detail-stage-column" aria-label="局部解剖图板"><div class="detail-plate-heading"><h3 id="detailPlateTitle"></h3><a id="detailOriginal" download>保存独立图板 ↓</a></div><div id="detailStage" class="detail-stage" tabindex="0" aria-label="局部图，可拖动平移，滚轮缩放，方向键平移"><div id="detailPaper" class="detail-paper"><img id="detailImage" alt="" draggable="false"><div id="detailMarkers"></div></div><div id="detailLoading">正在展开局部图谱…</div></div><div class="detail-stage-footer"><p>点选编号查看说明 · 图谱按需要显露组织<br>拖动平移 · 双击适应图板</p><div class="detail-reader-zoom"><button id="detailZoomOut" type="button" aria-label="缩小局部图">−</button><output id="detailZoomValue">100%</output><button id="detailZoomIn" type="button" aria-label="放大局部图">＋</button><button id="detailFit" type="button">适应</button></div></div></section>
+        <aside id="detailSidebar" class="detail-reader-sidebar"><p class="eyebrow">由整体，走向细节</p><p id="detailReaderIntro"></p><p id="detailViewDescription"></p><div id="detailLandmarkList" class="detail-landmark-list" aria-label="局部结构标志"></div><section id="detailLandmarkInfo" aria-live="polite"></section><a id="detailSource" target="_blank" rel="noopener noreferrer">查看解剖教材来源 ↗</a></aside>
+      </div>
+    </div>
+  </dialog>
+  <script src="data.js"></script>
+  <script src="anatomy.js?v=3"></script>
+  <script src="detail-content.js?v=5"></script>
+  <script src="detail-viewer.js?v=5"></script>
+  <script src="course-content.js?v=5"></script>
+  <script src="course.js?v=5"></script>
+  <script src="app.js?v=5"></script>
+</body>
+</html>

@@ -1,0 +1,63 @@
+body.detail-open{overflow:hidden}
+#anatomyDetailDialog{width:min(1360px,calc(100vw - 36px));height:min(900px,calc(100dvh - 36px));max-width:none;max-height:none;padding:0;border:1px solid #d7cebf;border-radius:15px;background:#fcfaf6;color:#51483e;overflow:hidden;box-shadow:0 30px 110px #29201755}
+#anatomyDetailDialog::backdrop{background:#29241ed6;backdrop-filter:blur(6px)}
+.detail-reader-shell{height:100%;display:grid;grid-template-rows:auto auto minmax(0,1fr)}
+.detail-reader-heading{padding:20px 26px 15px;display:flex;justify-content:space-between;align-items:center;gap:20px;border-bottom:1px solid #e4dccf;background:#fffdf9}
+.detail-reader-brand{font-size:10px;letter-spacing:2px;color:#a28e75;margin:0 0 6px}
+.detail-reader-title-row{display:flex;align-items:baseline;gap:14px}
+#detailReaderTitle{font-family:Georgia,"Noto Serif SC","Songti SC",SimSun,serif;font-size:28px;font-weight:500;margin:0;color:#534333}
+#detailReaderEnglish{font-size:11px;color:#a3907b}
+.detail-reader-heading select{max-width:150px;padding:8px 12px;border:1px solid #dfd5c6;border-radius:6px;background:#fbf8f2;color:#715d47;font-size:12px}
+.detail-reader-actions{display:flex;align-items:center;gap:15px}
+#detailReaderClose{border:0;border-radius:6px;background:#efe7dc;padding:10px 15px;color:#78604a;font-size:12px;white-space:nowrap}
+.detail-reader-viewbar{display:flex;align-items:center;justify-content:space-between;gap:15px;padding:12px 26px;background:#f7f2e9;border-bottom:1px solid #e5dccf}
+#detailViewTabs{display:flex;gap:7px;flex-wrap:wrap}
+.detail-view-tab{font-size:12px;border:1px solid transparent;padding:8px 14px;border-radius:5px;background:none;color:#9a846a}
+.detail-view-tab.active{background:#fffefb;border-color:#d8c9b5;color:#855343;box-shadow:0 2px 4px #76523309}
+#detailPlateCount{font-size:10px;color:#a79782;white-space:nowrap}
+.detail-reader-layout{display:grid;grid-template-columns:minmax(0,1fr) 306px;min-height:0}
+.detail-stage-column{min-width:0;min-height:0;display:grid;grid-template-rows:auto minmax(0,1fr) auto;background:#fff;border-right:1px solid #e7dfd4}
+.detail-plate-heading{display:flex;align-items:baseline;justify-content:space-between;padding:18px 24px 0;gap:12px;z-index:1;pointer-events:none}
+#detailPlateTitle{font-family:Georgia,"Songti SC",SimSun,serif;font-size:18px;font-weight:400;margin:0;color:#877057}
+.detail-plate-heading span{font-size:10px;color:#b1a18d}
+#detailOriginal{font-size:10px;color:#a48a6d;pointer-events:auto;text-decoration:none;padding:6px 0;white-space:nowrap}
+#detailOriginal:hover{color:#86513c;text-decoration:underline}
+.detail-stage{position:relative;overflow:hidden;min-height:0;cursor:grab;touch-action:none;outline-offset:-4px}
+.detail-stage.dragging{cursor:grabbing}
+.detail-paper{position:absolute;left:50%;top:50%;transform-origin:center;will-change:transform}
+.detail-paper img{width:100%;height:100%;display:block;user-select:none;-webkit-user-drag:none;pointer-events:none}
+#detailMarkers{position:absolute;inset:0;pointer-events:none}
+.detail-marker{position:absolute;width:44px;height:44px;padding:0;border:0;background:none;display:grid;place-items:center;pointer-events:auto;transform-origin:center;z-index:2}
+.detail-marker span{width:23px;height:23px;border:1px solid #967d64;border-radius:50%;display:grid;place-items:center;font:11px Georgia,serif;color:#7f4c3e;background:#fffdf5ed;box-shadow:0 0 0 4px #fffdf783}
+.detail-marker.active span{background:#895547;color:#fff;border-color:#895547;box-shadow:0 0 0 5px #a8735224}
+.detail-marker em{display:none;position:absolute;left:35px;top:9px;background:#fffdf8ed;color:#704c36;font-size:11px;font-style:normal;white-space:nowrap;padding:4px 7px;border-radius:3px;box-shadow:0 2px 8px #53392010}
+.detail-marker.active em,.detail-marker:focus-visible em,.detail-marker:hover em{display:block}
+#detailLoading{position:absolute;inset:0;display:grid;place-items:center;font-size:12px;color:#aa967f;pointer-events:none}
+.detail-stage-footer{display:flex;justify-content:space-between;align-items:center;gap:12px;border-top:1px solid #eee7df;padding:12px 22px;background:#fffefa;z-index:3}
+.detail-stage-footer p{font-size:10px;color:#ab9880;margin:0;line-height:1.6}
+.detail-reader-zoom{display:flex;align-items:center;border:1px solid #ded4c4;border-radius:6px;background:#fff;white-space:nowrap}
+.detail-reader-zoom button{min-width:36px;height:34px;border:0;background:none;color:#7e644c;font-size:18px}
+.detail-reader-zoom output{font-size:10px;color:#9a8166;min-width:39px;text-align:center}
+#detailFit{font-size:11px;min-width:55px;border-left:1px solid #e5dacb}
+.detail-reader-sidebar{padding:22px;overflow:auto;min-height:0;background:#fcfaf5;scrollbar-width:thin}
+.detail-reader-sidebar .eyebrow{color:#a68a6c;font-size:9px;margin-bottom:10px}
+#detailReaderIntro{font-size:12px;line-height:1.85;color:#77644e;margin:0 0 14px}
+#detailViewDescription{font-size:11px;line-height:1.8;color:#aa9274;margin:0 0 23px}
+.detail-landmark-list{display:grid;gap:5px}
+.detail-landmark-row{display:flex;gap:10px;align-items:center;border:1px solid transparent;border-radius:6px;padding:10px;background:none;text-align:left;min-height:44px;color:#8b745a}
+.detail-landmark-row>span{font:11px Georgia,serif;color:#b4a187;width:19px}
+.detail-landmark-row strong{font-size:12px;font-weight:500;flex:1}
+.detail-landmark-row i{font-style:normal;font-size:12px;color:#b9aa97}
+.detail-landmark-row.active{border-color:#dfcdb8;background:#f4eadd;color:#805142}
+#detailLandmarkInfo{border-top:1px solid #e6d9c7;margin-top:22px;padding-top:20px;display:flex;gap:13px;min-height:140px}
+.detail-current-number{font:28px Georgia,serif;color:#d2bfa5;line-height:1.1}
+#detailLandmarkInfo h3{font-size:16px;font-weight:500;color:#805443;margin:0 0 10px}
+#detailLandmarkInfo p{font-size:12px;line-height:1.9;color:#90785f;margin:0}
+.detail-view-link{margin-top:14px;border:0;border-bottom:1px solid #c6a98d;background:none;color:#8a5845;font-size:11px;padding:4px 0}
+#detailSource{display:inline-block;font-size:10px;color:#a48a6c;margin-top:25px}
+.detail-open-button{width:100%;display:flex;align-items:center;justify-content:space-between;text-align:left;border:1px solid #d5bfaa;border-radius:7px;background:linear-gradient(110deg,#f4e9da,#fdf8ef);padding:13px 14px;margin:20px 0 24px;color:#84523d}
+.detail-open-button strong{font-size:12px;font-weight:600}
+.detail-open-button small{display:block;color:#ae9275;font-size:10px;margin-top:5px}
+.detail-open-button>span:last-child{font-size:18px}
+@media(max-width:1000px){.detail-reader-layout{grid-template-columns:minmax(0,1fr) 260px}.detail-reader-sidebar{padding:18px}.detail-reader-heading{padding:16px 20px}.detail-reader-viewbar{padding:10px 20px}.detail-reader-heading select{max-width:115px}}
+@media(max-width:700px){#anatomyDetailDialog{width:100vw;height:100dvh;border-radius:0;border:0;max-width:100vw;margin:0}.detail-reader-heading{padding:12px 14px;gap:8px}.detail-reader-title-row{gap:7px;display:block}#detailReaderTitle{font-size:23px}#detailReaderEnglish{display:none}.detail-reader-brand{font-size:8px;margin-bottom:4px;letter-spacing:1px}.detail-reader-actions{gap:8px}.detail-reader-heading select{max-width:95px;font-size:11px;padding:7px}#detailReaderClose{font-size:11px;padding:9px}.detail-reader-viewbar{padding:7px 12px;gap:5px}.detail-view-tab{padding:7px 9px;font-size:11px}#detailPlateCount{display:none}.detail-reader-layout{grid-template-columns:1fr;grid-template-rows:minmax(260px,50%) minmax(0,1fr)}.detail-stage-column{border-right:0;border-bottom:1px solid #ded4c5}.detail-plate-heading{padding:10px 14px 0}#detailPlateTitle{font-size:15px}.detail-plate-heading span{font-size:9px}.detail-stage-footer{padding:7px 12px}.detail-stage-footer p{font-size:9px;max-width:120px}.detail-reader-sidebar{padding:16px}.detail-landmark-list{grid-template-columns:repeat(2,minmax(0,1fr));gap:3px}.detail-landmark-row{padding:8px;gap:5px}.detail-landmark-row strong{font-size:11px}.detail-landmark-row>span{font-size:10px;width:16px}.detail-landmark-row i{display:none}#detailReaderIntro{font-size:11px;margin-bottom:6px}#detailViewDescription{font-size:10px;margin-bottom:14px}#detailLandmarkInfo{min-height:0;margin-top:15px;padding-top:15px}.detail-reader-zoom button{height:32px;min-width:32px}.detail-marker em{font-size:10px}}

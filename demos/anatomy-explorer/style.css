@@ -1,0 +1,142 @@
+@charset "UTF-8";
+:root{--ink:#182f35;--muted:#718087;--paper:#f7f8f5;--line:#e4e9e5;--accent:#25736a;--pale:#e8f1eb;--red:#e17c70;--blue:#6caff0;--white:#fff;--shadow:0 8px 30px #20362b08;font-family:Inter,"Segoe UI","Microsoft YaHei",sans-serif;color:var(--ink);font-synthesis:none}
+*{box-sizing:border-box}body{margin:0;background:var(--paper);font-size:14px}button,input{font:inherit}button,a,input{-webkit-tap-highlight-color:transparent}button{cursor:pointer}button{color:inherit}a{color:inherit}button:focus-visible,a:focus-visible,input:focus-visible{outline:3px solid #60b9a9;outline-offset:3px}button:disabled{opacity:.4;cursor:default}[hidden]{display:none!important}.site-header{height:88px;padding:0 32px;display:flex;align-items:center;justify-content:space-between;background:#fff;border-bottom:1px solid var(--line);gap:20px}.brand{text-decoration:none;display:flex;gap:12px;align-items:center;font-weight:750;font-size:20px;letter-spacing:1px;white-space:nowrap}.brand small{display:block;font-size:8px;letter-spacing:2px;font-weight:500;color:#80908b;margin-top:6px}.brand-mark{font-family:Georgia,serif;background:var(--ink);color:#cde4cb;width:44px;height:44px;display:grid;place-items:center;font-size:32px;border-radius:50%;font-weight:normal}.mode-tabs{display:flex;gap:4px;background:#f3f5f1;padding:5px;border-radius:12px}.mode-tabs button{border:0;padding:10px 22px;border-radius:8px;background:transparent;color:#7b8781;font-weight:600}.mode-tabs button.active{background:#fff;box-shadow:0 2px 8px #24372a0b;color:var(--ink)}.mode-tabs span{font-weight:400;font-size:17px;margin-left:6px}.progress-button{display:flex;gap:7px;align-items:center;border:0;background:none;font-size:12px;white-space:nowrap;color:#7a8780}.progress-button strong{font-size:18px;color:var(--ink);font-weight:600}.progress-dot{width:7px;height:7px;border-radius:50%;background:#528f74;margin-right:5px}.workspace{display:grid;grid-template-columns:244px minmax(380px,1fr) 302px;max-width:1920px;margin:auto;min-height:calc(100vh - 88px)}.catalog{background:#fff;border-right:1px solid var(--line);padding:31px 22px 20px;min-width:0}.eyebrow{font-size:10px;letter-spacing:1.5px;font-weight:650;color:#758b81;margin:0 0 12px}.catalog-intro h1{font-size:28px;letter-spacing:-.5px;font-weight:600;line-height:1.55;margin:0 0 11px}.catalog-intro>p:last-child{font-size:11px;line-height:1.9;color:var(--muted);margin:0 0 25px}.search-box{display:flex;align-items:center;background:#f5f7f4;border:1px solid #edf0eb;border-radius:8px;padding:0 10px;gap:8px;height:42px}.search-box>span{font-size:24px;line-height:1;color:#6c7e73}.search-box input{width:100%;font-size:11px;border:0;background:none;min-width:0;outline-offset:4px}.search-box kbd{font-family:inherit;color:#8b9891;border:1px solid #d7dfd7;border-radius:3px;font-size:10px;padding:0 3px}.section-title{display:flex;align-items:center;justify-content:space-between;gap:8px;margin:25px 0 11px}.section-title h2{font-size:12px;font-weight:650;margin:0;letter-spacing:.3px}.text-button{background:none;border:0;padding:3px 0;font-size:11px;color:#788c80}.text-button:hover{color:var(--accent)}.layers{display:grid;gap:5px}.layer{display:flex;align-items:center;gap:10px;padding:10px;border-radius:7px;cursor:pointer;position:relative;transition:background .15s}.layer:hover{background:#f6f8f4}.layer:has(input:checked){background:#eef4ee}.layer>span.name{flex:1;font-size:12px}.layer input{appearance:none;border:1.3px solid #c3cec5;background:transparent;width:15px;height:15px;margin:0;border-radius:4px;display:grid;place-content:center;cursor:pointer}.layer input:checked{background:var(--accent);border-color:var(--accent)}.layer input:checked:after{content:"✓";color:white;font-size:11px}.dot{display:inline-block;width:7px;height:7px;border-radius:50%;background:var(--dot);flex-shrink:0}.layer .count{font-size:10px;color:#849489}.layer-actions{display:flex;gap:7px;margin-top:12px}.quiet-button{font-size:10px;border:1px solid var(--line);border-radius:5px;padding:8px;background:#fff;flex:1}.quiet-button:hover{background:#f0f5ef}.list-heading{margin-top:25px}#resultCount{font-size:10px;color:var(--muted)}.structure-list{max-height:327px;overflow:auto;padding-right:4px;scrollbar-width:thin;scrollbar-color:#d9e3da transparent}.structure-item{display:flex;gap:8px;align-items:center;width:100%;text-align:left;border:0;background:none;padding:9px;border-radius:6px;font-size:12px;color:#627269;margin-bottom:3px}.structure-item .en{font-size:9px;color:#9aa69f;margin-left:auto;max-width:88px;overflow:hidden;text-overflow:ellipsis;white-space:nowrap}.structure-item:hover{background:#f3f6f0}.structure-item.selected{background:#e6efe6;color:#356247;font-weight:600}.structure-item .visited{color:#6d9979;font-size:10px}.empty{padding:20px 6px;color:var(--muted);font-size:12px;line-height:1.8}.catalog-footer{display:flex;gap:10px;color:#7d8e82;margin-top:24px;padding-top:18px;border-top:1px solid var(--line);align-items:center}.catalog-footer p{font-size:10px;line-height:1.9;margin:0}.catalog-footer p span{color:#a0ada3}.shortcut-icon{font-size:22px}.atlas{padding:29px 27px 20px;min-width:0;position:relative}.atlas-heading{display:flex;align-items:center;justify-content:space-between;margin-bottom:21px}.atlas-heading .eyebrow{font-size:9px;letter-spacing:1.7px;margin-bottom:7px}.atlas-heading h2{font-size:21px;font-weight:600;letter-spacing:.7px;margin:0}.view-badge{font-size:10px;border:1px solid #dbe4dc;border-radius:100px;padding:7px 10px;color:#728477;display:flex;gap:9px;align-items:center}.live-dot{width:4px;height:4px;background:#7e9e7b;border-radius:50%}.viewer{background:radial-gradient(ellipse at 50% 38%,#214851 0%,#15323c 48%,#10252e 100%);border-radius:15px;position:relative;overflow:hidden;height:770px;isolation:isolate;color:#daeaed;box-shadow:0 10px 30px #0c1e2610}.viewer:before{content:"";position:absolute;inset:0;background-image:linear-gradient(#a3bac704 1px,transparent 1px),linear-gradient(90deg,#a3bac704 1px,transparent 1px);background-size:36px 36px;pointer-events:none;z-index:-1}.viewer-top{position:absolute;top:21px;left:23px;right:23px;z-index:2;display:flex;justify-content:space-between;align-items:center;gap:10px;color:#90b2ba;font-size:9px;letter-spacing:.5px}.label-switch{display:flex;align-items:center;gap:6px;cursor:pointer;white-space:nowrap}.label-switch input{accent-color:#9cc4b4;width:12px;height:12px}.orientation{position:absolute;left:20%;right:20%;top:56px;display:flex;justify-content:space-between;font-size:9px;color:#648a94;letter-spacing:1px;pointer-events:none}.svg-mount{position:absolute;inset:59px 14px 70px;touch-action:none;cursor:grab}.svg-mount:active{cursor:grabbing}.svg-mount>svg{width:100%;height:100%;overflow:visible}.structure{pointer-events:auto;cursor:pointer;transition:opacity .18s,filter .18s}.structure:hover{filter:brightness(1.22)}.structure.selected{filter:url(#selectionGlow) brightness(1.2)}.structure.selected>path:not(.vessel-hit),.structure.selected>ellipse,.structure.selected>circle{stroke:#f2e7b4!important;stroke-width:1.8!important}.anatomy-layer{transition:opacity .25s}.anatomy-layer.is-hidden{display:none}.structure.dimmed{opacity:.15;pointer-events:none}.anatomy-layer[data-layer=arteries] .structure,.anatomy-layer[data-layer=veins] .structure{stroke-linecap:round;stroke-linejoin:round}.vessel-hit{stroke:transparent!important;stroke-width:17!important;fill:none!important;pointer-events:stroke;filter:none}.svg-label{font-family:"Microsoft YaHei",sans-serif;font-size:13px;fill:#cee1e0;pointer-events:none}.svg-label line{stroke:#809b9f;stroke-width:.8}.svg-label .label-node{fill:#a9c7c6}.svg-label.selected text{fill:#f4e6b7}.svg-label.selected line{stroke:#d9ca9d}.svg-label text{paint-order:stroke;stroke:#16343c;stroke-width:3px;stroke-linejoin:round}.viewer-bottom{position:absolute;bottom:25px;left:23px;right:20px;display:flex;align-items:center;justify-content:space-between;gap:10px;z-index:2}.view-note{font-size:8px;color:#74949d}.zoom-controls{display:flex;align-items:center;gap:3px;background:#ffffff09;border:1px solid #ffffff0b;border-radius:7px;padding:3px}.zoom-controls button{background:none;color:#b2c7cc;border:0;border-radius:4px;width:27px;height:27px;font-size:18px}.zoom-controls button:hover{background:#ffffff15}.zoom-controls output{font-size:9px;min-width:36px;text-align:center;color:#9db9c0}.anatomy-legend{position:absolute;bottom:68px;left:24px;display:flex;gap:14px;font-size:8px;color:#7f9ca5;pointer-events:none}.anatomy-legend span{display:flex;align-items:center;gap:5px}.arterial{background:#eb897a}.venous{background:#69a8dc}.tissue{background:#d6b496}.canvas-caption{display:flex;align-items:center;justify-content:space-between;margin-top:12px;color:#97a398;font-size:9px;gap:10px}.canvas-caption button{font-size:10px}.organ-tooltip{position:absolute;z-index:8;pointer-events:none;background:#f5f8f2;color:#23433c;padding:8px 12px;border-radius:6px;font-size:11px;box-shadow:0 3px 20px #0002;white-space:nowrap}.details{padding:31px 24px 22px;background:#fff;border-left:1px solid var(--line);min-width:0}.detail-kicker{display:flex;justify-content:space-between;font-size:10px;color:#7e8c82;letter-spacing:.5px}.detail-kicker>span:last-child{font-size:9px;color:#b0b9af}.detail-name{font-size:33px;font-weight:500;letter-spacing:1px;margin:24px 0 6px;line-height:1.35}.detail-en{font-size:11px;color:#9ba79f;letter-spacing:.4px;margin:0 0 18px}.detail-tags{display:flex;gap:7px;margin-bottom:26px;flex-wrap:wrap}.tag{display:inline-flex;align-items:center;gap:5px;font-size:9px;border-radius:4px;background:#edf4ee;color:#6b8d75;padding:5px 8px}.tag.region{background:#f4f5f1;color:#939e92}.detail-section{margin-bottom:20px}.detail-section h3{margin:0 0 7px;font-size:10px;font-weight:650;color:#9ba89e;letter-spacing:1px;display:flex;align-items:center;gap:8px}.detail-section h3 span{font-size:13px;color:#719485}.detail-section p{font-size:11px;line-height:1.95;margin:0;color:#50655b}.fact{border-left:2px solid #b8cdb7;padding:10px 0 10px 12px;margin:22px 0 18px}.fact h3{font-size:10px;margin:0 0 6px;color:#789575;font-weight:600}.fact p{font-size:10px;line-height:1.9;color:#7d897b;margin:0}.detail-footer{display:flex;justify-content:space-between;align-items:center;gap:10px;margin:20px 0 27px}.source-link{color:#849487;text-decoration:none;font-size:9px}.source-link:hover{text-decoration:underline}.learn-button{border:1px solid #d9e5d8;border-radius:5px;color:#628463;background:#fff;padding:7px 9px;font-size:9px}.learn-button.marked{background:#e9f2e7}.flow-section{border-top:1px solid var(--line);padding-top:2px}.small-muted{font-size:8px;color:#9fac9d}.flow-intro{font-size:10px;color:#91a08f;line-height:1.8;margin:0 0 13px}.flow-steps{display:flex;gap:5px;flex-wrap:wrap}.flow-step{background:#f3f6f0;border:1px solid transparent;border-radius:5px;font-size:9px;padding:6px 8px;display:flex;align-items:center;gap:5px;color:#8a9a88}.flow-step.active{border-color:#8ab19a;background:#e5f0e7;color:#32634d}.flow-step .num{font-size:8px;opacity:.6}.flow-controls{display:flex;gap:7px;margin:15px 0 10px}.primary-button{background:#2e6154;border:0;border-radius:7px;color:white;display:flex;justify-content:space-between;align-items:center;font-size:11px;padding:11px 13px;gap:10px;flex:1}.primary-button:hover{background:#214f44}.primary-button span{font-size:17px;font-weight:400}.icon-button{border:1px solid var(--line);background:#fff;border-radius:7px;min-width:34px;min-height:34px;font-size:20px}.flow-explanation{font-size:10px;line-height:1.9;color:#6b8170;min-height:38px;margin:0}.details-footnote{text-align:center;font-size:9px;line-height:1.9;color:#a8b3a6;border-top:1px solid var(--line);padding-top:20px;margin-top:25px}.quiz-panel{padding:20px;background:#fff;border:1px solid var(--line);border-radius:10px;margin-top:16px}.quiz-top{display:flex;justify-content:space-between;align-items:center;gap:15px}.quiz-top h3{font-size:17px;margin:0}.quiz-top>span{font-size:10px;color:var(--muted)}.quiz-panel p{font-size:12px;line-height:1.8;color:#7c8a80}.quiz-target{font-size:22px;color:#376959;font-weight:600}.quiz-actions{display:flex;gap:8px;align-items:center}.quiz-actions .primary-button{flex:0 1 120px}.quiz-actions .quiet-button{flex:none;padding:10px 13px;font-size:11px}.quiz-feedback{min-height:24px;color:#427954!important}.quiz-feedback.wrong{color:#b27b50!important}.quiz-actions .score{margin-left:auto;color:#94a38f;font-size:11px}dialog{border:0;border-radius:16px;width:min(520px,calc(100vw - 36px));padding:27px;box-shadow:0 20px 120px #0e2c3b40;color:var(--ink)}dialog::backdrop{background:#10262a65;backdrop-filter:blur(4px)}.dialog-heading{display:flex;justify-content:space-between;align-items:center;gap:20px}.dialog-heading h2{font-size:21px;margin:0}.dialog-heading button{border:0;color:#809184}#dialogBody p,#dialogBody li{font-size:13px;line-height:1.9;color:#6c8073}#dialogBody ul{padding-left:18px}.progress-grid{display:grid;gap:8px}.progress-row{display:flex;justify-content:space-between;padding:10px 0;border-bottom:1px solid var(--line);font-size:12px}.toast{position:fixed;bottom:24px;left:50%;transform:translateX(-50%);background:#234a40;color:#fff;padding:12px 20px;border-radius:8px;box-shadow:0 6px 30px #0002;z-index:20;font-size:12px}.flow-active .structure.flow-current{filter:url(#selectionGlow) brightness(1.2)}.flow-dot{fill:#ffe0b1;filter:drop-shadow(0 0 3px #ffd096);pointer-events:none}.app-loaded .details{animation:arrive .4s ease both}@keyframes arrive{from{opacity:0;transform:translateY(5px)}to{opacity:1;transform:translateY(0)}}
+@media(min-width:1600px){.workspace{grid-template-columns:282px minmax(380px,1fr) 340px}.catalog{padding:34px 28px}.atlas{padding:33px 38px}.details{padding:34px 30px}.viewer{height:850px}.structure-list{max-height:390px}.detail-section p{font-size:12px}.catalog-intro h1{font-size:32px}}
+@media(max-width:1180px){.workspace{grid-template-columns:208px minmax(340px,1fr) 260px}.catalog{padding:25px 15px}.details{padding:25px 18px}.atlas{padding:25px 18px}.catalog-intro h1{font-size:25px}.mode-tabs button{padding:10px 16px}.site-header{padding:0 22px}.detail-name{font-size:28px}.viewer{height:740px}.viewer-top{left:15px;right:15px}.view-note{font-size:7px}.viewer-bottom{left:15px;right:12px}}
+@media(max-width:960px){.workspace{grid-template-columns:195px minmax(340px,1fr)}.details{grid-column:1/-1;display:grid;grid-template-columns:1fr 1fr;column-gap:36px;border-top:1px solid var(--line);border-left:0;padding:26px}.detail-kicker{grid-column:1/-1}.detail-name{margin-top:18px}.details-footnote{display:none}.flow-section{border-top:0;padding:0;margin-top:19px}.atlas{padding:23px 17px}.viewer{height:730px}.structure-list{max-height:300px}.catalog{padding-top:26px}.brand{font-size:18px}.progress-button{font-size:10px;gap:4px}.site-header{height:78px;padding:0 20px}.mode-tabs button{padding:9px 14px;font-size:12px}.mode-tabs{margin-left:auto}}
+@media(max-width:620px){.site-header{height:auto;min-height:78px;flex-wrap:wrap;padding:17px 18px;gap:16px}.brand{font-size:17px}.brand small{font-size:7px}.brand-mark{width:36px;height:36px;font-size:28px}.progress-button{margin-left:auto}.mode-tabs{order:3;flex:1;margin:0}.mode-tabs button{flex:1}.workspace{display:flex;flex-direction:column}.catalog{padding:22px 18px 17px;border-right:0;border-bottom:1px solid var(--line)}.catalog-intro{display:none}.search-box{height:43px}.search-box input{font-size:14px}.search-box kbd{display:none}.section-title{margin-top:18px}.layers{display:flex;gap:7px;flex-wrap:wrap}.layer{padding:9px 10px;border:1px solid var(--line);gap:6px;min-height:40px}.layer .count{display:none}.layer input{width:13px;height:13px}.layer>span.name{font-size:11px}.layer-actions{margin-top:10px}.quiet-button{min-height:35px}.structure-list{display:flex;overflow:auto;max-height:110px;flex-wrap:wrap;gap:4px;padding:0}.structure-item{width:auto;padding:8px 10px;border:1px solid #edf0eb;font-size:11px;min-height:35px;margin:0}.structure-item .en{display:none}.list-heading{margin-top:17px}.catalog-footer{display:none}.atlas{padding:24px 14px 20px}.atlas-heading{margin:0 4px 16px}.atlas-heading h2{font-size:20px}.viewer{height:690px}.viewer-top{font-size:9px;top:18px;left:17px;right:17px}.svg-mount{inset:55px 3px 70px}.orientation{top:50px}.view-note{font-size:8px}.anatomy-legend{left:16px}.details{display:block;padding:27px 24px}.detail-section p{font-size:13px}.detail-section h3{font-size:11px}.detail-name{font-size:33px}.detail-en{font-size:12px}.fact p{font-size:12px}.flow-section{border-top:1px solid var(--line);padding-top:4px}.flow-step{font-size:11px;padding:8px 10px}.flow-intro,.flow-explanation{font-size:12px}.source-link,.learn-button{font-size:11px}.detail-footer{margin-bottom:25px}.primary-button{font-size:12px;min-height:42px}.icon-button{min-width:42px;min-height:42px}.zoom-controls button{width:33px;height:33px}.canvas-caption{font-size:8px}.view-badge{font-size:9px}.toast{max-width:90vw;width:max-content}.quiz-top h3{font-size:15px}}
+@media(prefers-reduced-motion:reduce){*,*:before,*:after{animation:none!important;transition:none!important;scroll-behavior:auto!important}}
+
+.view-actions{display:flex;align-items:center;gap:15px}.view-actions .text-button{font-size:10px;white-space:nowrap}@media(max-width:620px){.view-actions{gap:8px}.view-actions .text-button{font-size:9px}}
+body.quiz-active .flow-section{display:none}body.quiz-active #viewerTitle{font-size:18px}.view-actions #quickQuizNext{white-space:nowrap;flex:none;padding:8px 10px;color:#346b55}.atlas-heading{gap:12px}@media(max-width:620px){.atlas-heading{flex-wrap:wrap}.view-actions{margin-left:auto}}
+
+/* textbook-restyle overrides
+   A quiet ivory plate and printed-atlas annotation palette. Layout, sizing,
+   responsive rules and interaction visibility remain defined above. */
+:root{
+  --ink:#352f2a;
+  --muted:#797268;
+  --paper:#f6f4ef;
+  --line:#e7e1d7;
+  --accent:#83504e;
+  --pale:#f3ece6;
+  --shadow:0 8px 30px #493a2908;
+  --atlas-paper:#fcfaf4;
+  --atlas-ink:#4b3d34;
+  --atlas-rule:#978579;
+  --atlas-selection:#854747;
+}
+button:focus-visible,a:focus-visible,input:focus-visible{outline-color:#a7766b}
+.site-header,.catalog,.details,.quiz-panel{background:#fff}
+.brand-mark{background:#584238;color:#fcf7ec}
+.brand small,.eyebrow,.atlas-heading .eyebrow,.detail-kicker,.text-button{color:#86796c}
+.catalog-intro h1,.atlas-heading h2,.detail-name,.dialog-heading h2{
+  font-family:"Noto Serif SC","Source Han Serif SC","Songti SC","SimSun",serif;
+}
+.mode-tabs{background:#f3f0ea}
+.mode-tabs button{color:#82796f}
+.mode-tabs button.active{background:#fff;box-shadow:0 2px 8px #59442f0b;color:#563b32}
+.progress-button,.catalog-footer{color:#82776b}
+.progress-dot,.live-dot{background:#a0876a}
+.search-box{background:#f7f5f0;border-color:#eae4db}
+.search-box>span,.search-box kbd{color:#8e8276}
+.search-box kbd{border-color:#ddd3c7}
+.layer:hover,.structure-item:hover,.quiet-button:hover{background:#f8f4ee}
+.layer:has(input:checked){background:#f5efe8}
+.layer input{border-color:#cabdb0}
+.layer .count,.structure-item .en,.catalog-footer p span,.detail-kicker>span:last-child{color:#9a8e81}
+.structure-list{scrollbar-color:#ddd2c3 transparent}
+.structure-item{color:#6e6257}
+.structure-item.selected{background:#f2e7e1;color:#75443d}
+.structure-item .visited{color:#867455}
+.viewer{
+  background:linear-gradient(120deg,#fdfbf6 0%,#fcfaf4 56%,#f7f3e9 100%);
+  color:var(--atlas-ink);
+  box-shadow:inset 0 0 0 1px #e7dfd2,0 10px 30px #56412b08;
+}
+.viewer:before{
+  background-image:linear-gradient(#8b775306 1px,transparent 1px),linear-gradient(90deg,#8b775306 1px,transparent 1px);
+}
+.viewer-top{color:#776b5e}
+.label-switch input{accent-color:#8e6558}
+.orientation{color:#938373}
+.view-badge{color:#82715f;border-color:#dfd4c5;background:#fbf8f1}
+.view-note,.anatomy-legend{color:#8d7d6c}
+.zoom-controls{background:#fffdf7e8;border-color:#e4dacb}
+.zoom-controls button{color:#6e5948}
+.zoom-controls button:hover{background:#eee5d8}
+.zoom-controls output{color:#8a7563}
+.canvas-caption{color:#9a8b7a}
+.organ-tooltip{background:#fffdf8;color:#5b4033;box-shadow:0 3px 20px #4b352b18}
+.svg-label{fill:var(--atlas-ink)}
+.svg-label line{stroke:var(--atlas-rule)}
+.svg-label .label-node{fill:#876c57}
+.svg-label text{stroke:var(--atlas-paper)}
+.svg-label.selected text{fill:var(--atlas-selection)}
+.svg-label.selected line{stroke:var(--atlas-selection)}
+.svg-label.selected .label-node{fill:var(--atlas-selection)}
+.structure:hover{filter:brightness(.98)}
+.structure.selected,.flow-active .structure.flow-current{filter:none}
+.structure.selected>path:not(.vessel-hit),.structure.selected>ellipse,.structure.selected>circle{
+  stroke:var(--atlas-selection)!important;
+  stroke-width:1.5!important;
+}
+/* Keep vascular paths in their anatomical red/blue classification colors. */
+.anatomy-layer[data-layer=arteries] .structure:not(.atlas-hotspot).selected>path:not(.vessel-hit){stroke:#c45c55!important;stroke-width:6!important}
+.anatomy-layer[data-layer=veins] .structure:not(.atlas-hotspot).selected>path:not(.vessel-hit){stroke:#598fb5!important;stroke-width:6!important}
+.flow-dot{fill:#96574c;filter:none}
+.detail-en,.small-muted,.flow-intro,.details-footnote{color:#998b7b}
+.tag{background:#f4ece3;color:#8c6e51}
+.tag.region{background:#f5f2ed;color:#8a7c6e}
+.detail-section h3{color:#968575}
+.detail-section h3 span{color:#9b7762}
+.detail-section p{color:#69594c}
+.fact{border-color:#cbb49a}
+.fact h3{color:#92704f}
+.fact p{color:#8a7967}
+.source-link{color:#94816d}
+.learn-button{border-color:#dfd2c1;color:#87674b}
+.learn-button.marked{background:#f4ede1}
+.flow-step{background:#f6f2eb;color:#9b8872}
+.flow-step.active{background:#f0e4da;border-color:#bc9a85;color:#825746}
+.primary-button{background:#80584a}
+.primary-button:hover{background:#684437}
+.flow-explanation{color:#86705b}
+.quiz-panel p{color:#887968}
+.quiz-target,.view-actions #quickQuizNext{color:#805046}
+.quiz-feedback{color:#657358!important}
+.quiz-feedback.wrong{color:#a56a4e!important}
+.quiz-actions .score{color:#9b896f}
+dialog{box-shadow:0 20px 120px #45312630}
+dialog::backdrop{background:#34291e59}
+.dialog-heading button{color:#8c7966}
+#dialogBody p,#dialogBody li{color:#7a6857}
+.toast{background:#6d4c3e;box-shadow:0 6px 30px #4a33251a}
+
+/* Raster atlas integration: place a PNG in .atlas-illustration and apply
+   .atlas-hotspot to its SVG .structure groups. Default geometry stays clear. */
+.atlas-illustration{pointer-events:none}
+.structure.atlas-hotspot{filter:none;pointer-events:all}
+.structure.atlas-hotspot :is(path:not(.vessel-hit),ellipse,circle,rect,polygon,polyline,line){
+  fill:transparent!important;
+  stroke:transparent!important;
+  stroke-width:1.2!important;
+  vector-effect:non-scaling-stroke;
+  pointer-events:all;
+}
+.structure.atlas-hotspot:hover :is(path:not(.vessel-hit),ellipse,circle,rect,polygon,polyline,line){
+  fill:#85474705!important;
+  stroke:#85474780!important;
+}
+.structure.atlas-hotspot.selected :is(path:not(.vessel-hit),ellipse,circle,rect,polygon,polyline,line){
+  fill:#85474708!important;
+  stroke:var(--atlas-selection)!important;
+}
+.body-silhouette{fill:#b5a7960a;stroke:#aa988573;stroke-width:1}.surface-contours{stroke:#ac9b87;stroke-opacity:.11}.orientation-markers{fill:#9a8672}.atlas-illustration{pointer-events:none}.structure.atlas-hotspot{pointer-events:all}.structure.atlas-hotspot path[fill="none"]{fill:none!important;stroke-width:10!important;pointer-events:stroke!important}.structure.atlas-hotspot:hover :is(path,ellipse,circle,rect,polygon),.structure.atlas-hotspot.selected :is(path,ellipse,circle,rect,polygon){stroke:transparent!important;fill:#8547470a!important}.structure.atlas-hotspot path[fill="none"]{fill:none!important}.anatomy-layer[data-layer="skeleton"] .atlas-hotspot:hover :is(path,ellipse,circle,rect,polygon){fill:#8547470a!important}.anatomy-layer[data-layer="arteries"] .structure.selected>path:not(.vessel-hit),.anatomy-layer[data-layer="veins"] .structure.selected>path:not(.vessel-hit){stroke-width:revert-layer!important;stroke:revert-layer!important}.structure .vessel-sheen,.structure .vessel-shadow{pointer-events:none}.structure.selected .vessel-core{filter:drop-shadow(0 0 2px #83504e66)}.plate-renal{display:none}.renal-view .plate-main{display:none}.renal-view .plate-renal{display:block}.anatomy-layer[data-layer="organs"]:not(.renal-view) .structure:is([data-id="kidneys"],[data-id="ureters"]){pointer-events:none}.anatomy-layer[data-layer="organs"]:not(.renal-view) .structure:is([data-id="kidneys"],[data-id="ureters"]) *{pointer-events:none}.renal-view .structure:not([data-id="kidneys"]):not([data-id="ureters"]):not([data-id="bladder"]){display:none}
+.anatomy-layer[data-layer="arteries"] .structure.selected>path:not(.vessel-hit),.anatomy-layer[data-layer="veins"] .structure.selected>path:not(.vessel-hit){stroke:var(--paint-stroke)!important;stroke-width:var(--paint-width)!important}
+#svgMount .anatomy-layer .structure.atlas-hotspot:is(:hover,.selected) :is(path,ellipse,circle,rect,polygon,polyline,line){stroke:transparent!important;fill:transparent!important}
+#svgMount .raster-vascular :is(.vessel-shadow,.vessel-core,.vessel-sheen){opacity:0!important;pointer-events:none!important;filter:none!important}
+#svgMount .raster-vascular .vascular-continuation{display:none!important}
+#svgMount .raster-vascular .vessel-hit{opacity:1!important;fill:none!important;stroke:transparent!important;pointer-events:stroke!important;filter:none!important;stroke-width:14!important}
+#svgMount .raster-vascular .structure{filter:none!important}
+.svg-label .vascular-location{fill:#fff8ee80;stroke:#8e4540;stroke-width:1.3;stroke-dasharray:2 2;vector-effect:non-scaling-stroke}

@@ -1,0 +1,76 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0, viewport-fit=cover" />
+    <meta name="theme-color" content="#ffffff" media="(prefers-color-scheme: light)" />
+    <meta name="theme-color" content="#0f100f" media="(prefers-color-scheme: dark)" />
+    <title>花生成语</title>
+    <link rel="icon" type="image/png" href="./favicon.png" />
+    <script type="module" crossorigin src="./assets/index-DP0dBFlc.js"></script>
+    <link rel="stylesheet" crossorigin href="./assets/index-713VBe0S.css">
+  </head>
+  <body>
+    <div id="root"></div>
+    <script>
+      /* Android 系统返回（含全面屏手势）接入应用内导航：
+         可返回 → history.back()；首页根视图 → 2 秒内连按两次退出 */
+      (function () {
+        function ready(fn) {
+          if (window.Capacitor && window.Capacitor.Plugins && window.Capacitor.Plugins.App) fn();
+          else {
+            var t = setInterval(function () {
+              if (window.Capacitor && window.Capacitor.Plugins && window.Capacitor.Plugins.App) {
+                clearInterval(t);
+                fn();
+              }
+            }, 100);
+            setTimeout(function () {
+              clearInterval(t);
+            }, 8000);
+          }
+        }
+        ready(function () {
+          var App = window.Capacitor.Plugins.App;
+          var lastBack = null;
+          function resetExitPrompt() {
+            lastBack = null;
+            var tip = document.querySelector(".exit-tip");
+            if (!tip) return;
+            clearTimeout(tip._t);
+            tip.style.opacity = "0";
+          }
+          window.addEventListener("popstate", resetExitPrompt);
+          App.addListener("backButton", function (data) {
+            if (data.canGoBack) {
+              resetExitPrompt();
+              history.back();
+              return;
+            }
+            var now = Date.now();
+            if (lastBack !== null && now - lastBack < 2000) {
+              resetExitPrompt();
+              App.exitApp();
+              return;
+            }
+            lastBack = now;
+            var tip = document.querySelector(".exit-tip") || (function () {
+              var el = document.createElement("div");
+              el.className = "exit-tip";
+              el.style.cssText =
+                "position:fixed;left:50%;bottom:96px;transform:translateX(-50%);z-index:99999;background:#141614;color:#F2F2EE;padding:9px 18px;border-radius:3px;font-size:13px;pointer-events:none;transition:opacity .3s;opacity:0";
+              document.body.appendChild(el);
+              return el;
+            })();
+            tip.textContent = "再按一次退出";
+            tip.style.opacity = "1";
+            clearTimeout(tip._t);
+            tip._t = setTimeout(function () {
+              tip.style.opacity = "0";
+            }, 1800);
+          });
+        });
+      })();
+    </script>
+  </body>
+</html>
